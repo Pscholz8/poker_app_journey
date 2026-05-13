@@ -1,2 +1,2 @@
 # poker_app_journey
-lifecycle of development for the poker equity app
+Development lifecycle of Poker Equity App
